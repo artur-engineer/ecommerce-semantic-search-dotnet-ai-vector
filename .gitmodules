@@ -1,0 +1,3 @@
+[submodule "strapi-headless-example-dotnetclient"]
+	path = strapi-headless-example-dotnetclient
+	url = https://github.com/artur-engineer/strapi-headless-example-dotnetclient.git

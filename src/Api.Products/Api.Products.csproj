@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+      <UserSecretsId>0efbc5a4-ba79-4f7f-bb8c-c2ba1a658d07</UserSecretsId>
+  </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.2" />
+        <PackageReference Include="Microsoft.Extensions.AI.OpenAI" Version="10.3.0" />
+        <PackageReference Include="Microsoft.Extensions.Configuration" Version="10.0.3" />
+        <PackageReference Include="Microsoft.Extensions.Configuration.UserSecrets" Version="10.0.3" />
+        <PackageReference Include="Microsoft.Extensions.VectorData.Abstractions" Version="10.0.0" />
+        <PackageReference Include="Microsoft.SemanticKernel.Connectors.InMemory" Version="1.72.0-preview" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\..\strapi-headless-example-dotnetclient\src\StrapiHeadless.Client\StrapiHeadless.Client.csproj" />
+    </ItemGroup>
+
+</Project>

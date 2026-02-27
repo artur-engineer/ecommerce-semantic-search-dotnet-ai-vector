@@ -1,0 +1,145 @@
+[
+  {
+    "title": "SonicBeat Noise Cancelling Headphones",
+    "description": "Wireless over-ear headphones with active noise cancellation and deep bass. Perfect for travel, flights and focused work sessions. 30-hour battery life and fast charging support.",
+    "price": 299,
+    "brand": "WaveSound",
+    "category": { "name": "Electronics" }
+  },
+  {
+    "title": "UltraLight Pro 14 Laptop",
+    "description": "Lightweight 14-inch laptop with Intel i7 processor, 16GB RAM and 1TB SSD. Designed for developers, remote workers and business travel. Long 14-hour battery life and ultra-slim aluminum body.",
+    "price": 1299,
+    "brand": "NovaTech",
+    "category": { "name": "Electronics" }
+  },
+  {
+    "title": "SmartFit Pro Watch",
+    "description": "Advanced smartwatch with heart rate monitoring, sleep tracking and fitness analytics. Compatible with Android and iOS. Waterproof design and 7-day battery life.",
+    "price": 239,
+    "brand": "ActiveTech",
+    "category": { "name": "Electronics" }
+  },
+  {
+    "title": "VisionX 27\" 4K Monitor",
+    "description": "27-inch 4K UHD monitor with HDR support and ultra-thin bezels. Ideal for designers, video editors and programmers. Adjustable ergonomic stand.",
+    "price": 499,
+    "brand": "PixelCore",
+    "category": { "name": "Electronics" }
+  },
+  {
+    "title": "PowerCharge 20000mAh Power Bank",
+    "description": "High-capacity portable charger with fast USB-C charging. Perfect for travel and outdoor adventures. Charges smartphone up to five times.",
+    "price": 59,
+    "brand": "Voltix",
+    "category": { "name": "Electronics" }
+  },
+
+  {
+    "title": "Classic White Minimal Sneakers",
+    "description": "Minimalist white leather sneakers designed for everyday comfort. Breathable lining and flexible sole. Perfect for casual and smart casual outfits.",
+    "price": 129,
+    "brand": "UrbanStep",
+    "category": { "name": "Fashion" }
+  },
+  {
+    "title": "Elegant Summer Midi Dress",
+    "description": "Lightweight floral midi dress ideal for summer events and weddings. Soft breathable fabric with flattering waist fit.",
+    "price": 159,
+    "brand": "BelleMode",
+    "category": { "name": "Fashion" }
+  },
+  {
+    "title": "Slim Fit Business Shirt",
+    "description": "Modern slim-fit cotton shirt designed for office and formal meetings. Wrinkle-resistant material and comfortable stretch fabric.",
+    "price": 89,
+    "brand": "TailorCraft",
+    "category": { "name": "Fashion" }
+  },
+  {
+    "title": "Leather Crossbody Bag",
+    "description": "Premium genuine leather crossbody bag with adjustable strap. Compact yet spacious interior for daily essentials.",
+    "price": 199,
+    "brand": "Milano Style",
+    "category": { "name": "Fashion" }
+  },
+  {
+    "title": "Lightweight Running Jacket",
+    "description": "Windproof and water-resistant jacket for running and outdoor training. Breathable mesh panels and reflective safety details.",
+    "price": 139,
+    "brand": "AeroWear",
+    "category": { "name": "Fashion" }
+  },
+
+  {
+    "title": "Modern Oak Dining Table",
+    "description": "Solid oak dining table with minimalist Scandinavian design. Seats up to six people. Durable natural wood finish.",
+    "price": 899,
+    "brand": "NordicHome",
+    "category": { "name": "Home & Kitchen" }
+  },
+  {
+    "title": "Compact Espresso Machine",
+    "description": "Compact espresso machine with integrated milk frother for cappuccino and latte. Perfect for small kitchens and coffee lovers.",
+    "price": 349,
+    "brand": "BrewMaster",
+    "category": { "name": "Home & Kitchen" }
+  },
+  {
+    "title": "Memory Foam Pillow",
+    "description": "Ergonomic memory foam pillow providing optimal neck and spine support. Ideal for side and back sleepers.",
+    "price": 79,
+    "brand": "SleepWell",
+    "category": { "name": "Home & Kitchen" }
+  },
+  {
+    "title": "Smart LED Floor Lamp",
+    "description": "Adjustable LED floor lamp with smart home integration. Change brightness and color temperature using mobile app.",
+    "price": 179,
+    "brand": "Lumina",
+    "category": { "name": "Home & Kitchen" }
+  },
+  {
+    "title": "Stainless Steel Cookware Set",
+    "description": "10-piece stainless steel cookware set suitable for induction and gas stoves. Durable, easy to clean and oven safe.",
+    "price": 499,
+    "brand": "ChefPro",
+    "category": { "name": "Home & Kitchen" }
+  },
+
+  {
+    "title": "Adjustable Dumbbell Set 5–40kg",
+    "description": "Space-saving adjustable dumbbells ideal for home gym strength training. Quick weight adjustment system.",
+    "price": 599,
+    "brand": "IronFlex",
+    "category": { "name": "Sports & Fitness" }
+  },
+  {
+    "title": "Marathon Pro Running Shoes",
+    "description": "Lightweight running shoes designed for long-distance training. Breathable mesh upper and responsive cushioning.",
+    "price": 189,
+    "brand": "StrideX",
+    "category": { "name": "Sports & Fitness" }
+  },
+  {
+    "title": "Foldable Yoga Mat Premium",
+    "description": "Non-slip foldable yoga mat with extra cushioning. Easy to carry and perfect for home workouts or studio sessions.",
+    "price": 69,
+    "brand": "ZenFit",
+    "category": { "name": "Sports & Fitness" }
+  },
+  {
+    "title": "Smart Fitness Tracker Band",
+    "description": "Fitness tracker with step counting, calorie tracking and heart rate monitoring. Ideal for daily activity tracking.",
+    "price": 99,
+    "brand": "ActivePulse",
+    "category": { "name": "Sports & Fitness" }
+  },
+  {
+    "title": "Outdoor Hiking Backpack 35L",
+    "description": "Lightweight 35-liter hiking backpack with waterproof material and ergonomic shoulder straps. Perfect for day trips.",
+    "price": 149,
+    "brand": "TrailPeak",
+    "category": { "name": "Sports & Fitness" }
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "version": 2,
+  "dgSpecHash": "W2nLsNv2dXE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Artur\\source\\YT\\ecommerce-semantic-search-dotnet-ai-vector\\src\\Api.Products\\Api.Products.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Artur\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.2\\microsoft.aspnetcore.openapi.10.0.2.nupkg.sha512",
+    "C:\\Users\\Artur\\.nuget\\packages\\microsoft.extensions.ai.abstractions\\10.3.0\\microsoft.extensions.ai.abstractions.10.3.0.nupkg.sha512",
+    "C:\\Users\\Artur\\.nuget\\packages\\microsoft.extensions.ai.openai\\10.3.0\\microsoft.extensions.ai.openai.10.3.0.nupkg.sha512",
+    "C:\\Users\\Artur\\.nuget\\packages\\microsoft.extensions.configuration\\10.0.3\\microsoft.extensions.configuration.10.0.3.nupkg.sha512",
+    "C:\\Users\\Artur\\.nuget\\packages\\microsoft.extensions.configuration.usersecrets\\10.0.3\\microsoft.extensions.configuration.usersecrets.10.0.3.nupkg.sha512",
+    "C:\\Users\\Artur\\.nuget\\packages\\microsoft.extensions.vectordata.abstractions\\10.0.0\\microsoft.extensions.vectordata.abstractions.10.0.0.nupkg.sha512",
+    "C:\\Users\\Artur\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512",
+    "C:\\Users\\Artur\\.nuget\\packages\\microsoft.semantickernel.connectors.inmemory\\1.72.0-preview\\microsoft.semantickernel.connectors.inmemory.1.72.0-preview.nupkg.sha512",
+    "C:\\Users\\Artur\\.nuget\\packages\\newtonsoft.json\\13.0.1\\newtonsoft.json.13.0.1.nupkg.sha512",
+    "C:\\Users\\Artur\\.nuget\\packages\\openai\\2.8.0\\openai.2.8.0.nupkg.sha512",
+    "C:\\Users\\Artur\\.nuget\\packages\\restease\\1.6.4\\restease.1.6.4.nupkg.sha512",
+    "C:\\Users\\Artur\\.nuget\\packages\\system.clientmodel\\1.8.1\\system.clientmodel.1.8.1.nupkg.sha512",
+    "C:\\Users\\Artur\\.nuget\\packages\\system.memory.data\\8.0.1\\system.memory.data.8.0.1.nupkg.sha512",
+    "C:\\Users\\Artur\\.nuget\\packages\\system.numerics.tensors\\10.0.2\\system.numerics.tensors.10.0.2.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "message": "PackageReference Microsoft.Extensions.Configuration will not be pruned. Consider removing this package from your dependencies, as it is likely unnecessary.",
+      "projectPath": "C:\\Users\\Artur\\source\\YT\\ecommerce-semantic-search-dotnet-ai-vector\\src\\Api.Products\\Api.Products.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\Artur\\source\\YT\\ecommerce-semantic-search-dotnet-ai-vector\\src\\Api.Products\\Api.Products.csproj",
+      "libraryId": "Microsoft.Extensions.Configuration",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "message": "PackageReference Microsoft.Extensions.Configuration.UserSecrets will not be pruned. Consider removing this package from your dependencies, as it is likely unnecessary.",
+      "projectPath": "C:\\Users\\Artur\\source\\YT\\ecommerce-semantic-search-dotnet-ai-vector\\src\\Api.Products\\Api.Products.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\Artur\\source\\YT\\ecommerce-semantic-search-dotnet-ai-vector\\src\\Api.Products\\Api.Products.csproj",
+      "libraryId": "Microsoft.Extensions.Configuration.UserSecrets",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}

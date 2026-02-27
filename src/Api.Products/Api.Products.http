@@ -1,0 +1,11 @@
+@HostAddress = http://localhost:5284
+
+GET {{HostAddress}}/search?query=headphones
+Accept: application/json
+
+###
+
+GET http://localhost:1337/api/products
+Accept: application/json
+Authorization: Bearer <<token>>
+
